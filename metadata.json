@@ -1,0 +1,6 @@
+{
+  "name": "Glamorous Makeup Studio",
+  "description": "Premium bridal and party makeup studio and beauty salon in Thane West, managed by Madhavi Ma'am.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
